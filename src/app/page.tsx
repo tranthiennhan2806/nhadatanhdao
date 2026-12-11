@@ -45,6 +45,13 @@ const TRAINING = [
   "Thực hành dẫn khách xem nhà cùng người kèm cặp",
 ];
 
+const BONUS = [
+  "Tặng khóa học quay dựng video bằng TikTok",
+  "Tặng khóa học chỉnh sửa video bằng TikTok",
+  "Được chuyên gia đào tạo bài bản, cầm tay chỉ việc",
+  "Ứng dụng ngay vào việc đăng tin, thu hút khách",
+];
+
 const PERKS = [
   "Không cần kinh nghiệm, được đào tạo từ đầu",
   "Thời gian làm việc linh động",
@@ -52,12 +59,13 @@ const PERKS = [
   "Được kèm cặp bởi người đi trước",
   "Hỗ trợ pháp lý và quy trình giao dịch",
   "Môi trường đoàn kết, thường xuyên giao lưu, chia sẻ",
+  "Tặng khóa học quay dựng & chỉnh sửa video TikTok bởi chuyên gia",
 ];
 
 const STEPS = [
   { n: "01", title: "Đăng ký", text: "Điền form ngắn gọn chỉ với vài thông tin." },
   { n: "02", title: "Được tư vấn", text: "Anh Đào liên hệ giải đáp và xếp lịch đào tạo." },
-  { n: "03", title: "Đào tạo", text: "Học kiến thức và kỹ năng, online hoặc trực tiếp." },
+  { n: "03", title: "Đào tạo", text: "Học kiến thức, kỹ năng và khóa quay dựng TikTok." },
   { n: "04", title: "Ra giao dịch", text: "Thực hành cùng người kèm cặp, làm đúng quy trình." },
 ];
 
@@ -67,6 +75,7 @@ const FAQ = [
   { q: "Lịch đào tạo như thế nào?", a: "Lịch đào tạo được sắp xếp linh động, online hoặc trực tiếp. Anh Đào sẽ liên hệ để chốt lịch phù hợp với bạn." },
   { q: "Thời gian làm việc có linh động không?", a: "Có. Bạn chủ động sắp xếp thời gian làm việc, chỉ cần tham gia các buổi đào tạo ban đầu." },
   { q: "Kết quả thực tế phụ thuộc vào điều gì?", a: "Thu nhập phụ thuộc vào sự nỗ lực và kết quả giao dịch của mỗi người, công ty không cam kết mức thu nhập cố định." },
+  { q: "Có được tặng khóa học quay dựng TikTok không?", a: "Có. Tham gia cùng Anh Đào, bạn được tặng khóa học quay dựng và chỉnh sửa video bằng TikTok, do chuyên gia đào tạo bài bản, áp dụng ngay vào việc đăng tin và thu hút khách." },
 ];
 
 const jobLd = {
@@ -74,7 +83,7 @@ const jobLd = {
   "@type": "JobPosting",
   title: "Sale / Cộng tác viên Bất động sản nhà phố",
   description:
-    "<p>Nhà Đất Anh Đào tuyển Sale/Cộng tác viên bất động sản nhà phố. Không cần kinh nghiệm, được đào tạo bài bản, thời gian linh động, hoa hồng theo kết quả giao dịch.</p>",
+    "<p>Nhà Đất Anh Đào tuyển Sale/Cộng tác viên bất động sản nhà phố. Không cần kinh nghiệm, được đào tạo bài bản, thời gian linh động, hoa hồng theo kết quả giao dịch. Tặng khóa học quay dựng và chỉnh sửa video bằng TikTok, được chuyên gia đào tạo bài bản.</p>",
   datePosted: "2026-12-11",
   validThrough: "2027-06-30T23:59",
   employmentType: ["CONTRACTOR", "PART_TIME", "FULL_TIME"],
@@ -105,14 +114,17 @@ export default function HomePage() {
         <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:py-20">
           <div>
             <p className="inline-block rounded-full border border-gold/50 bg-gold/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-gold-light">
-              🔥 Đang tuyển dụng • Đào tạo bài bản
+              🔥 Đang tuyển dụng • Tặng khóa học TikTok
             </p>
             <h1 className="mt-5 font-serif text-4xl font-extrabold leading-[1.15] sm:text-5xl">
               Tuyển Sale Bất động sản Nhà phố –{" "}
-              <span className="gold-text">Gia nhập Anh Đào, vững nghề từ đầu</span>
+              <span className="gold-text">Gia nhập cùng Nhà Đất Anh Đào, vững nghề từ đầu, thu nhập bùng nổ</span>
             </h1>
             <p className="mt-5 max-w-xl text-lg text-white/75">
-              Nhà Đất Anh Đào tuyển và đào tạo cộng tác viên bất động sản nhà phố. Không cần kinh nghiệm – được kèm cặp thực chiến – thời gian linh động.
+              Nhà Đất Anh Đào tuyển dụng và đào tạo cộng tác viên bất động sản nhà phố và mảng nhà thuê. Không cần kinh nghiệm – được kèm cặp thực chiến – thời gian linh động.
+            </p>
+            <p className="mt-3 inline-flex items-center gap-2 rounded-xl border border-gold/40 bg-gold/10 px-4 py-2 text-sm font-semibold text-gold-light">
+              🎁 Tặng khóa học quay dựng & chỉnh sửa video TikTok – chuyên gia đào tạo bài bản
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#ung-tuyen" className="btn-gold">🚀 Ứng tuyển ngay</a>
@@ -122,6 +134,7 @@ export default function HomePage() {
               <li>✔ Không cần kinh nghiệm</li>
               <li>✔ Thời gian linh động</li>
               <li>✔ Đào tạo bài bản</li>
+              <li>✔ Tặng khóa học TikTok</li>
             </ul>
           </div>
           <div className="relative mx-auto w-full max-w-md lg:max-w-none">
@@ -161,6 +174,21 @@ export default function HomePage() {
                 </li>
               ))}
             </ul>
+
+            {/* QUÀ TẶNG KHÓA HỌC TIKTOK */}
+            <div className="mt-6 rounded-2xl border border-gold/40 bg-gradient-to-br from-gold/15 to-brand-red/10 p-5">
+              <p className="font-serif text-xl font-bold text-gold-light">🎁 Quà tặng: Khóa học TikTok</p>
+              <p className="mt-1 text-sm text-white/75">
+                Tặng khóa học quay dựng và chỉnh sửa video bằng TikTok, được chuyên gia đào tạo bài bản – áp dụng ngay vào việc đăng tin, thu hút khách.
+              </p>
+              <ul className="mt-3 space-y-2">
+                {BONUS.map((b) => (
+                  <li key={b} className="flex gap-3 text-sm text-white/85">
+                    <span className="mt-0.5 text-gold-light">✔</span><span>{b}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
           <div>
             <h3 className="text-lg font-bold">✨ Quyền lợi khi tham gia</h3>
@@ -227,6 +255,7 @@ export default function HomePage() {
               Đừng chờ cơ hội đến, hãy <span className="gold-text">chủ động tạo nên cơ hội</span>
             </h2>
             <p className="mt-4 text-white/70">Chỉ mất 1 phút. Điền thông tin, Anh Đào sẽ liên hệ tư vấn và xếp lịch đào tạo cho bạn.</p>
+            <p className="mt-3 text-sm font-semibold text-gold-light">🎁 Đăng ký hôm nay – nhận ngay khóa học quay dựng & chỉnh sửa TikTok từ chuyên gia.</p>
             <a href={`tel:${SITE.phone}`} className="mt-6 inline-flex items-center gap-3 rounded-2xl border border-gold/40 bg-white/5 px-5 py-4">
               <span className="text-2xl">📞</span>
               <span>
